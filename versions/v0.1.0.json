@@ -1,0 +1,17 @@
+{
+  "schema_version": "1",
+  "version": "0.1.0",
+  "status": "historical_local_only",
+  "published_at": "2026-07-29T09:21:32Z",
+  "source": {
+    "visibility": "private",
+    "commit": "de6ad9df1d69d290034107ff78667e9c245bf6ee",
+    "tag": "v0.1.0"
+  },
+  "asset": null,
+  "notes": [
+    "初始本机开发与验收版本。",
+    "该版本没有公开 DMG 或可验证的历史安装包摘要。",
+    "公开仓库只保留历史说明，不补造安装资产。"
+  ]
+}

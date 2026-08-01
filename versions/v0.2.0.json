@@ -1,0 +1,43 @@
+{
+  "schema_version": "1",
+  "version": "0.2.0",
+  "status": "public_preview",
+  "published_at": "2026-08-01T15:28:45Z",
+  "release_url": "https://github.com/kimplwjf/gpx-terrain-print-studio-releases/releases/tag/v0.2.0",
+  "source": {
+    "visibility": "private",
+    "commit": "f962fdcf8a2c532dcfd8637f4a80ece24db43580",
+    "tag": "v0.2.0"
+  },
+  "platform": {
+    "architecture": "arm64",
+    "minimum_macos": "14.0"
+  },
+  "signing": {
+    "identity": "ad-hoc",
+    "hardened_runtime": false,
+    "notarized": false,
+    "distribution_class": "github_prerelease_preview"
+  },
+  "asset": {
+    "filename": "迹塑工坊-0.2.0-arm64.dmg",
+    "size_bytes": 18977906,
+    "sha256": "5b5d802b1de4da33a3542474f88ac5fd2c6a7ddcd0e91fb2eedd3d3eba78a69f"
+  },
+  "verification": {
+    "backend_tests": 840,
+    "backend_coverage_percent": 83.86,
+    "frontend_tests": 237,
+    "playwright_e2e_tests": 21,
+    "swift_tests": 7,
+    "macos_package_qa": "passed",
+    "code_review": "approved",
+    "security_review": "approved"
+  },
+  "source_exposure": {
+    "readable_backend_python": false,
+    "frontend_source_maps": false,
+    "readable_blender_runtime_scripts": 18,
+    "reverse_engineering_impossible": false
+  }
+}
